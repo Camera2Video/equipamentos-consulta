@@ -1226,7 +1226,7 @@
   {"id_item": "52", "Equipamento": "AMPLIFICADOR DE HEADPHONE JK AUDIO REMOTEAMP", "Patrimonio": "003083", "NS": "RAO4096", "Grupo": "APOIO 5992 (ACCELO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "003084", "NS": "C0112L0463", "Grupo": "APOIO 5992 (ACCELO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1478", "Equipamento": "PAINEL DE LED ENERGIA PROLITE  6000  MC", "Patrimonio": "003085", "NS": "3098", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "1479", "Equipamento": "PAINEL DE LED ENERGIA PROLITE  6000  MC  30  X  30", "Patrimonio": "003086", "NS": "3103", "Grupo": "LOCAÇÃO", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": ""},
+  {"id_item": "1479", "Equipamento": "PAINEL DE LED ENERGIA PROLITE  6000  MC  30  X  30", "Patrimonio": "003086", "NS": "3103", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "1561", "Equipamento": "RECEPTOR LECTROSONICS IFB R  1  A", "Patrimonio": "003087", "NS": "27337", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1319", "Equipamento": "MONITOR DE VIDEO WOHLER RM  2443  W  2  HD", "Patrimonio": "003090", "NS": "RM2443AA12122309", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "1773", "Equipamento": "SWITCHER QOS INTELBRAS", "Patrimonio": "003092", "NS": "290300", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
