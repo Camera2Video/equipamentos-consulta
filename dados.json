@@ -4777,7 +4777,7 @@
   {"id_item": "1454", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM ICS  1016", "Patrimonio": "009323", "NS": "26NC0622", "Grupo": "LOCAÇÃO", "Cliente": "BAND", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
   {"id_item": "1454", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM ICS  1016", "Patrimonio": "009324", "NS": "26NC0628", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
   {"id_item": "1454", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM ICS  1016", "Patrimonio": "009325", "NS": "26NC0626", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
-  {"id_item": "1454", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM ICS  1016", "Patrimonio": "009326", "NS": "26NC0623", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
+  {"id_item": "1454", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM ICS  1016", "Patrimonio": "009326", "NS": "26NC0623", "Grupo": "LOCAÇÃO", "Cliente": "BAND", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
   {"id_item": "1454", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM ICS  1016", "Patrimonio": "009327", "NS": "26NC0621", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
   {"id_item": "1357", "Equipamento": "MONITOR MULTI FORMAT LCD BON BPM  24  OLS", "Patrimonio": "009328", "NS": "B003M275", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1113", "Equipamento": "MESA DE SOM MIXER PEAVEY  10  CANAIS PV  10", "Patrimonio": "009329", "NS": "0AAIF040251", "Grupo": "ANGRA DOS REIS", "Cliente": "", "Observacoes": ""},
