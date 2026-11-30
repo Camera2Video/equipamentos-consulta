@@ -5289,7 +5289,7 @@
   {"id_item": "1979", "Equipamento": "UNIDADE DE COMENTATOR SONIFEX AVN CU  4", "Patrimonio": "009946", "NS": "TL0134377", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "814", "Equipamento": "HD EXTERNO LACIE  5  TB", "Patrimonio": "009947", "NS": "NL6ATNFR", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "814", "Equipamento": "HD EXTERNO LACIE  5  TB", "Patrimonio": "009948", "NS": "NL6ATZN2", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
-  {"id_item": "814", "Equipamento": "HD EXTERNO LACIE  5  TB", "Patrimonio": "009949", "NS": "NL6ATZOV", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO PC LOGGER ESPN------------------------\r\nESCRITO EM: 31/08/2026 10:03"},
+  {"id_item": "814", "Equipamento": "HD EXTERNO LACIE  5  TB", "Patrimonio": "009949", "NS": "NL6ATZOV", "Grupo": "LOCAÇÃO", "Cliente": "TV GLOBO", "Observacoes": "NO PC LOGGER ESPN------------------------\r\nESCRITO EM: 31/08/2026 10:03"},
   {"id_item": "1460", "Equipamento": "PAINEL DE CONTROLE BLACKMAGIC ATEM  1  M E ADVANCED", "Patrimonio": "009950", "NS": "10559569", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "1521", "Equipamento": "PEDESTAL TV  32  A  75", "Patrimonio": "009951", "NS": "6943223104992", "Grupo": "ANGRA DOS REIS", "Cliente": "", "Observacoes": ""},
   {"id_item": "1973", "Equipamento": "TV SAMSUNG T4300", "Patrimonio": "009952", "NS": "Y4HX3X1TB33334R", "Grupo": "SEM GRUPO", "Cliente": "", "Observacoes": ""},
