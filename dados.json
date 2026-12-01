@@ -1166,7 +1166,7 @@
   {"id_item": "2023", "Equipamento": "VIEWFINDER SONY DXF  801", "Patrimonio": "001822", "NS": "107383", "Grupo": "INATIVO", "Cliente": "", "Observacoes": ""},
   {"id_item": "406", "Equipamento": "CARTAO CF DELKIN DEVICES  32  GB", "Patrimonio": "001823", "NS": "MC300", "Grupo": "ANGRA DOS REIS", "Cliente": "", "Observacoes": ""},
   {"id_item": "852", "Equipamento": "HEADSET CLEAR COM CC  95", "Patrimonio": "001824", "NS": "HD615", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
-  {"id_item": "1042", "Equipamento": "LENTE FUJINON XA  17  X  7  .  6  BERM M  58  B", "Patrimonio": "001827", "NS": "427780", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "1042", "Equipamento": "LENTE FUJINON XA  17  X  7  .  6  BERM M  58  B", "Patrimonio": "001827", "NS": "427780", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "2024", "Equipamento": "VIEWFINDER SONY HDVF  20  A", "Patrimonio": "001828", "NS": "172097", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "129", "Equipamento": "BATERIA CAMERA  2  NP F  550", "Patrimonio": "001829", "NS": "8888", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "377", "Equipamento": "CARREGADOR DE BATERIA SONY AC VQ  1050", "Patrimonio": "001833", "NS": "30059710", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
