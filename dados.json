@@ -6647,7 +6647,7 @@
   {"id_item": "212", "Equipamento": "(FREESPEAK) BELTPACK CLEAR COM FREESPEAK II BP  1  G  9", "Patrimonio": "011460", "NS": "71975", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "212", "Equipamento": "(FREESPEAK) BELTPACK CLEAR COM FREESPEAK II BP  1  G  9", "Patrimonio": "011461", "NS": "71985", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "850", "Equipamento": "HEADSET CLEAR COM CC  300", "Patrimonio": "011462", "NS": "264110", "Grupo": "SNG2", "Cliente": "", "Observacoes": "KIT FREESPEAK"},
-  {"id_item": "850", "Equipamento": "HEADSET CLEAR COM CC  300", "Patrimonio": "011463", "NS": "364110", "Grupo": "PENDENTES SNG2", "Cliente": "", "Observacoes": "KIT FREESPEAK"},
+  {"id_item": "850", "Equipamento": "HEADSET CLEAR COM CC  300", "Patrimonio": "011463", "NS": "364110", "Grupo": "INATIVO", "Cliente": "", "Observacoes": "KIT FREESPEAK"},
   {"id_item": "850", "Equipamento": "HEADSET CLEAR COM CC  300", "Patrimonio": "011464", "NS": "464110", "Grupo": "PENDENTES SNG2", "Cliente": "", "Observacoes": "KIT FREESPEAK"},
   {"id_item": "850", "Equipamento": "HEADSET CLEAR COM CC  300", "Patrimonio": "011465", "NS": "564110", "Grupo": "PENDENTES SNG2", "Cliente": "", "Observacoes": "KIT FREESPEAK"},
   {"id_item": "850", "Equipamento": "HEADSET CLEAR COM CC  300", "Patrimonio": "011466", "NS": "664110", "Grupo": "PENDENTES SNG2", "Cliente": "", "Observacoes": "KIT FREESPEAK"},
