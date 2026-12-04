@@ -1229,7 +1229,7 @@
   {"id_item": "1086", "Equipamento": "MATRIZ DE VIDEO MSC", "Patrimonio": "003011", "NS": "MSC-10492", "Grupo": "INATIVO", "Cliente": "", "Observacoes": "NA SALA TÉCNICA - 17/11/25"},
   {"id_item": "1086", "Equipamento": "MATRIZ DE VIDEO MSC", "Patrimonio": "003012", "NS": "MSC-10493", "Grupo": "INATIVO", "Cliente": "", "Observacoes": "NA SALA TÉCNICA - 17/11/25"},
   {"id_item": "1208", "Equipamento": "MIXER ALESIS MULTIMIX  12  R", "Patrimonio": "003013", "NS": "21A41208073702631", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
-  {"id_item": "1208", "Equipamento": "MIXER ALESIS MULTIMIX  12  R", "Patrimonio": "003014", "NS": "21A41106073700961", "Grupo": "SEM GRUPO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "1208", "Equipamento": "MIXER ALESIS MULTIMIX  12  R", "Patrimonio": "003014", "NS": "21A41106073700961", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1577", "Equipamento": "RECEPTOR SHURE UR  5", "Patrimonio": "003019", "NS": "1MB07", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1319", "Equipamento": "MONITOR DE VIDEO WOHLER RM  2443  W  2  HD", "Patrimonio": "003022", "NS": "RM2443AA12122319", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "52", "Equipamento": "AMPLIFICADOR DE HEADPHONE JK AUDIO REMOTEAMP", "Patrimonio": "003023", "NS": "RA04092", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
