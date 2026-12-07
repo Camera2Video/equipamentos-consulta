@@ -3081,7 +3081,7 @@
   {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006567", "NS": "5971010", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006568", "NS": "5971168", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006569", "NS": "6038028", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
-  {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006570", "NS": "5971139", "Grupo": "SNG3", "Cliente": "", "Observacoes": ""},
+  {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006570", "NS": "5971139", "Grupo": "SNG3", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": ""},
   {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006571", "NS": "5970856", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "572", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  3  G", "Patrimonio": "006572", "NS": "6037582", "Grupo": "PENDENTES 5992", "Cliente": "", "Observacoes": "5992\r\nSAIDA OPTICA RUIM\r\nENTRADA ELETRICA RUIM"},
   {"id_item": "571", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  12  G", "Patrimonio": "006573", "NS": "6037642", "Grupo": "PENDENTES 5992", "Cliente": "", "Observacoes": ""},
