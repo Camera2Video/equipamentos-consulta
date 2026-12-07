@@ -200,7 +200,7 @@
   {"id_item": "1762", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  48   750  W", "Patrimonio": "012439", "NS": "7483C2F6A522", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1762", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  48   750  W", "Patrimonio": "012438", "NS": "7483C2F6A594", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1762", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  48   750  W", "Patrimonio": "012440", "NS": "7483C2F6A351", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "012446", "NS": "C0107A0441", "Grupo": "APOIO FORD", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": ""},
+  {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "012446", "NS": "C0107A0441", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "012447", "NS": "C0106K2291", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "012448", "NS": "C0106K2292", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "012449", "NS": "C0111L1786", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
