@@ -4850,7 +4850,7 @@
   {"id_item": "1689", "Equipamento": "SPLITER HDMI  1  X  4  FEASSO", "Patrimonio": "009330", "NS": "033900", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "679", "Equipamento": "DOLLY SACHTLER", "Patrimonio": "009331", "NS": "133900", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NA SALA TÉCNICA"},
   {"id_item": "679", "Equipamento": "DOLLY SACHTLER", "Patrimonio": "009332", "NS": "233009", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NA SALA TÉCNICA"},
-  {"id_item": "679", "Equipamento": "DOLLY SACHTLER", "Patrimonio": "009333", "NS": "333009", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NA SALA TÉCNICA"},
+  {"id_item": "679", "Equipamento": "DOLLY SACHTLER", "Patrimonio": "009333", "NS": "333009", "Grupo": "LOCAÇÃO", "Cliente": "CASABLANCA", "Observacoes": "NA SALA TÉCNICA"},
   {"id_item": "679", "Equipamento": "DOLLY SACHTLER", "Patrimonio": "009334", "NS": "433009", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NA SALA TÉCNICA"},
   {"id_item": "725", "Equipamento": "ESTACAO DE USUARIO DE DESKTOP AVOCENT AMX  5130", "Patrimonio": "009335", "NS": "0270348536", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "667", "Equipamento": "DISTRIBUIDOR DE VIDEO VDA  236  /  4  PHASE", "Patrimonio": "009336", "NS": "F460", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
