@@ -1699,7 +1699,7 @@
   {"id_item": "2012", "Equipamento": "VIEWFINDER RUIGE TL  701", "Patrimonio": "004093", "NS": "1404130208", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "1006", "Equipamento": "LENTE CANON KJ  20  X  8  .  2  B KRSD", "Patrimonio": "004094", "NS": "62711860", "Grupo": "LOCAÇÃO", "Cliente": "ABLINK", "Observacoes": ""},
   {"id_item": "534", "Equipamento": "CONTROLE DE ZOOM CANON ZSD  15  MII", "Patrimonio": "004095", "NS": "PC2231", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
-  {"id_item": "469", "Equipamento": "CASTANHA FOCUS CANON FM  12", "Patrimonio": "004096", "NS": "PC2235", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
+  {"id_item": "469", "Equipamento": "CASTANHA FOCUS CANON FM  12", "Patrimonio": "004096", "NS": "PC2235", "Grupo": "ALERJ", "Cliente": "CASABLANCA", "Observacoes": ""},
   {"id_item": "1473", "Equipamento": "PAINEL DE LED  36  DMX  512", "Patrimonio": "004097", "NS": "692FSM0330036", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": "INDO PARA O ATEGO POR NECESSIDADE DESSE APOIO - ESCRITO EM 19/01/26\r\n***************************************************\r\nSALA DE REUNIÃO - EM 17/11/25"},
   {"id_item": "617", "Equipamento": "CTR DE FOCO CANON FFC  15", "Patrimonio": "004099", "NS": "PC2233", "Grupo": "APOIO SNG2 (VW)", "Cliente": "CASABLANCA", "Observacoes": ""},
   {"id_item": "619", "Equipamento": "CTR DE ZOOM CANON ZSD  15  MII", "Patrimonio": "004100", "NS": "PC2234", "Grupo": "APOIO SNG2 (VW)", "Cliente": "CASABLANCA", "Observacoes": ""},
