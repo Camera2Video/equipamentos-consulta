@@ -117,7 +117,7 @@
   {"id_item": "2165", "Equipamento": "HEADSET CLEAR COM CC 260", "Patrimonio": "012346", "NS": "HSCC0002", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": "ENVIADO À MANUTENÇÃO APÓS O CADASTRO, PARA ALTERAÇÃO DO PLUG (5PINOS PARA 4 PINOS)"},
   {"id_item": "2166", "Equipamento": "SWITCH TRENDNET TPE 224 WS", "Patrimonio": "000087", "NS": "0014D120319D", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2166", "Equipamento": "SWITCH TRENDNET TPE 224 WS", "Patrimonio": "000088", "NS": "0014D12031B5", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "1456", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM V  12  LD", "Patrimonio": "999999", "NS": "100036-951", "Grupo": "FORD", "Cliente": "FORD", "Observacoes": "EQUIPAMENTO DA SAVANA\r\nPATRIMÔNIOS SAVANA: 001477 E 001167"},
+  {"id_item": "1456", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM V  12  LD", "Patrimonio": "999999", "NS": "100036-951", "Grupo": "FORD", "Cliente": "", "Observacoes": "EQUIPAMENTO DA SAVANA\r\nPATRIMÔNIOS SAVANA: 001477 E 001167"},
   {"id_item": "2167", "Equipamento": "NOBREAK APC SMART UPS RT 6000 VA 6000VA (SURT6000XLI)", "Patrimonio": "012362", "NS": "US1129210616", "Grupo": "SALA TÉCNICA", "Cliente": "", "Observacoes": ""},
   {"id_item": "2167", "Equipamento": "NOBREAK APC SMART UPS RT 6000 VA 6000VA (SURT6000XLI)", "Patrimonio": "012363", "NS": "Q51158", "Grupo": "SALA TÉCNICA", "Cliente": "", "Observacoes": ""},
   {"id_item": "2168", "Equipamento": "NOBREAK APC SMART UPS RT 6000 VA 6000VA (SURT6000XLT)", "Patrimonio": "012364", "NS": "QS1350170028", "Grupo": "SALA TÉCNICA", "Cliente": "", "Observacoes": ""},
