@@ -1022,7 +1022,7 @@
   {"id_item": "209", "Equipamento": "BELTPACK CLEAR COM RS  601", "Patrimonio": "001381", "NS": "C0110A0165", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1905", "Equipamento": "TRIPE DE ILUMINACAO", "Patrimonio": "001384", "NS": "DC654434", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1556", "Equipamento": "RECEPTOR EW  100  DE RACK", "Patrimonio": "001387", "NS": "U115837", "Grupo": "SEM GRUPO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "1323", "Equipamento": "MONITOR DUPLO PRM  902  A TVLOGIC", "Patrimonio": "001389", "NS": "902DZ100018", "Grupo": "SNG4", "Cliente": "", "Observacoes": "ENTREGUE AO ABEL------------------------\r\nESCRITO EM: 27/07/2026 11:28"},
+  {"id_item": "1323", "Equipamento": "MONITOR DUPLO PRM  902  A TVLOGIC", "Patrimonio": "001389", "NS": "902DZ100018", "Grupo": "SNG4", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": "ENTREGUE AO ABEL------------------------\r\nESCRITO EM: 27/07/2026 11:28"},
   {"id_item": "1212", "Equipamento": "MIXER DE AUDIO SONY MXP  290", "Patrimonio": "001393", "NS": "22567", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "1382", "Equipamento": "MONITOR SONY BVM A  14  F  5  U", "Patrimonio": "001398", "NS": "2000530", "Grupo": "ALERJ", "Cliente": "", "Observacoes": "PARA A ALERJ------------------------\r\nESCRITO EM: 08/06/2026 10:23\r\nNO RACK 1 DA LOCAÇÃO EM 18/11/25"},
   {"id_item": "247", "Equipamento": "CABECOTE DUTCH SACHTLER VIDEO  18", "Patrimonio": "001399", "NS": "18D14377", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
