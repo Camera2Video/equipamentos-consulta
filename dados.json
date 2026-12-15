@@ -479,7 +479,7 @@
   {"id_item": "1576", "Equipamento": "RECEPTOR SHURE SLX  4", "Patrimonio": "000589", "NS": "0531071192-02", "Grupo": "ALERJ", "Cliente": "CAMERA2", "Observacoes": "PARA A ALERJ HOJE------------------------\r\nESCRITO EM: 22/06/2026 09:55"},
   {"id_item": "1199", "Equipamento": "MICROFONE S FIO SHURE SLX  2", "Patrimonio": "000593", "NS": "0531071191-04", "Grupo": "INATIVO", "Cliente": "", "Observacoes": "EQUIPAMENTO PARA A SUCATA; DEFEITO NA PLACA, CUJO PRECO É O DO MICROFONE\r\n************************************************\r\nCASE C/ 11 RECEPTORES DE RACK\r\nMANUTENÇÃO 05/12/24"},
   {"id_item": "628", "Equipamento": "DECK SONY PDW HD  1200", "Patrimonio": "000594", "NS": "0060826", "Grupo": "SALA DE REUNIÃO", "Cliente": "", "Observacoes": "NO RACK 2 DA LOCAÇÃO EM 18/11/25"},
-  {"id_item": "852", "Equipamento": "HEADSET CLEAR COM CC  95", "Patrimonio": "000595", "NS": "HD595", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
+  {"id_item": "852", "Equipamento": "HEADSET CLEAR COM CC  95", "Patrimonio": "000595", "NS": "HD595", "Grupo": "APOIO SNG2 (VW)", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": ""},
   {"id_item": "2045", "Equipamento": "VT SONY PVV  3", "Patrimonio": "000597", "NS": "12008", "Grupo": "INATIVO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2023", "Equipamento": "VIEWFINDER SONY DXF  801", "Patrimonio": "000598", "NS": "103042", "Grupo": "SEM GRUPO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1398", "Equipamento": "MONITOR SONY PVM  9  L  2", "Patrimonio": "000600", "NS": "2013257", "Grupo": "SALA DE REUNIÃO", "Cliente": "", "Observacoes": "DEIXADO NO PÓLO ONTEM, PELO RICARDO. ESTÁ NA SALA DE REUNIÃO------------------------\r\nESCRITO EM: 10/09/2026 10:27"},
