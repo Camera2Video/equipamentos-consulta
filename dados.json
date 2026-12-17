@@ -7406,7 +7406,7 @@
   {"id_item": "2176", "Equipamento": "SPLITTER COAXIAL GECEN 6 WAY GS01 06", "Patrimonio": "012395", "NS": "593210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2176", "Equipamento": "SPLITTER COAXIAL GECEN 6 WAY GS01 06", "Patrimonio": "012396", "NS": "693210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2176", "Equipamento": "SPLITTER COAXIAL GECEN 6 WAY GS01 06", "Patrimonio": "012397", "NS": "793210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "732", "Equipamento": "EVS XT GO (6 CH)", "Patrimonio": "012398", "NS": "A511980", "Grupo": "5992", "Cliente": "", "Observacoes": ""},
+  {"id_item": "732", "Equipamento": "EVS XT GO (6 CH)", "Patrimonio": "012398", "NS": "A511980", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "1620", "Equipamento": "CONTROLADORA EVS LSM GO", "Patrimonio": "012399", "NS": "R203060", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "571", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  12  G", "Patrimonio": "012400", "NS": "15272770", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "571", "Equipamento": "CONVERSOR BLACKMAGIC OPTICAL TO SDI  12  G", "Patrimonio": "012401", "NS": "15272056", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
@@ -7476,7 +7476,7 @@
   {"id_item": "2139", "Equipamento": "PATCHBAY BLACK LION AUDIO PBR TT", "Patrimonio": "012465", "NS": "PBRTT9601749", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
   {"id_item": "1706", "Equipamento": "SUNGUN AMARAN ACE P 60  X", "Patrimonio": "012466", "NS": "6HL04H90727", "Grupo": "ENG VERDE ESPN RIO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1706", "Equipamento": "SUNGUN AMARAN ACE P 60  X", "Patrimonio": "012467", "NS": "6HL04J91096", "Grupo": "ENG VERDE ESPN RIO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2173", "Equipamento": "EVS XT 3 6U - (PROPRIEDADE DA EVS)", "Patrimonio": "999997", "NS": "014510", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2173", "Equipamento": "EVS XT 3 6U - (PROPRIEDADE DA EVS)", "Patrimonio": "999997", "NS": "014510", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "2169", "Equipamento": "FILTRO TIFFEN POLARIZADOR 95mm", "Patrimonio": "999998", "NS": "8999999", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1456", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM V  12  LD", "Patrimonio": "999999", "NS": "100036-951", "Grupo": "FORD", "Cliente": "", "Observacoes": "EQUIPAMENTO DA SAVANA\r\nPATRIMÔNIOS SAVANA: 001477 E 001167"}
 ]
