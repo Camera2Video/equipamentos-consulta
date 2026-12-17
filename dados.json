@@ -2522,7 +2522,7 @@
   {"id_item": "673", "Equipamento": "DISTRIBUIDOR USB KVM EXTENDER TX", "Patrimonio": "006363", "NS": "363600", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1251", "Equipamento": "MONITOR AOC  18  ,  5  E  970  SWHNL", "Patrimonio": "006364", "NS": "463600", "Grupo": "APOIO 5992 (ACCELO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1984", "Equipamento": "V MIX PADRAO RACK GIGABYTE Z  490  CORE I  7  RTX  2060", "Patrimonio": "006365", "NS": "GC6365", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "JOSELI RECOLHENDO HOJE, ENCAMINHANDO PARA A ALERJ PARA MANUTENÇÃO - JOÃO VITOR - ESCRITO EM 19/02/26\r\n*****************************************************\r\nCASE SHOTOO - 17/11/25"},
-  {"id_item": "2", "Equipamento": "3PLAY NEWTEK  3  PXD  425", "Patrimonio": "006366", "NS": "M8AF19519360950", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "COM CONTROLE"},
+  {"id_item": "2", "Equipamento": "3PLAY NEWTEK  3  PXD  425", "Patrimonio": "006366", "NS": "M8AF19519360950", "Grupo": "5992", "Cliente": "", "Observacoes": "COM CONTROLE"},
   {"id_item": "1688", "Equipamento": "SPLITER HDMI  1  X  4", "Patrimonio": "006367", "NS": "676300", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "672", "Equipamento": "DISTRIBUIDOR USB KVM EXTENDER RX", "Patrimonio": "006368", "NS": "368006", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1897", "Equipamento": "TRANSMISSOR SONY WRT  822  B", "Patrimonio": "006369", "NS": "105540", "Grupo": "ENG ESPN SP", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": ""},
