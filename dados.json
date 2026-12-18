@@ -7490,5 +7490,8 @@
   {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012476", "NS": "SA00Q0GG", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012477", "NS": "SA00Q0JE", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2180", "Equipamento": "LAPTOP LENOVO LEGION 5", "Patrimonio": "012478", "NS": "MP2VJ82N", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2181", "Equipamento": "COMPUTADOR MAC MINI A3534", "Patrimonio": "012479", "NS": "XNLVPJ17Y1", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2181", "Equipamento": "COMPUTADOR MAC MINI A3534", "Patrimonio": "012479", "NS": "XNLVPJ17Y1", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012480", "NS": "F09FC2644838", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012481", "NS": "F09FC26445F5", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012482", "NS": "F09FC264460", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
