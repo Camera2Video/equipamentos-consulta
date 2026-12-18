@@ -7489,5 +7489,6 @@
   {"id_item": "1207", "Equipamento": "MINI PC LENOVO THINKCENTRE M  920  Q", "Patrimonio": "012475", "NS": "MZ020CJK", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "UPC: 198153571543\r\nWLAN MAC: D4AB1A6BFA3\r\nMAC: C85309524E8F"},
   {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012476", "NS": "SA00Q0GG", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012477", "NS": "SA00Q0JE", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2180", "Equipamento": "LAPTOP LENOVO LEGION 5", "Patrimonio": "012478", "NS": "MP2VJ82N", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2180", "Equipamento": "LAPTOP LENOVO LEGION 5", "Patrimonio": "012478", "NS": "MP2VJ82N", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2181", "Equipamento": "COMPUTADOR MAC MINI A3534", "Patrimonio": "012479", "NS": "XNLVPJ17Y1", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
