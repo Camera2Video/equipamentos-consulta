@@ -7505,5 +7505,7 @@
   {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012491", "NS": "01007FG0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012492", "NS": "01007FN0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012493", "NS": "01007BU0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
-  {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012494", "NS": "P3N269E2N667YW", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012494", "NS": "P3N269E2N667YW", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012495", "NS": "SLL27932LW8LKB", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012496", "NS": "HER29932J2J25", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
