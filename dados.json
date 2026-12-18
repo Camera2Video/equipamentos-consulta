@@ -7518,5 +7518,8 @@
   {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012504", "NS": "UXK2S942LXXTMX", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012505", "NS": "LNL28952PAYS9Z", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012506", "NS": "K0820861", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012507", "NS": "K0820850", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""}
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012507", "NS": "K0820850", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012508", "NS": "K0828847", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012509", "NS": "K0820849", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012510", "NS": "K0820858", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""}
 ]
