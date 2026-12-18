@@ -1896,7 +1896,7 @@
   {"id_item": "211", "Equipamento": "(TEMPEST) BELTPACK CLEAR COM TEMPEST  2400", "Patrimonio": "004685", "NS": "1005227", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "129", "Equipamento": "BATERIA CAMERA  2  NP F  550", "Patrimonio": "004688", "NS": "BT6901", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "134", "Equipamento": "(TEMPEST) BATERIA CLEAR COM TEMPEST  2400", "Patrimonio": "004690", "NS": "7136366", "Grupo": "INATIVO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "1856", "Equipamento": "TESTADOR DE CABO DE AUDIO QBOX", "Patrimonio": "004691", "NS": "514927", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
+  {"id_item": "1849", "Equipamento": "TESTADOR DE CABO DE AUDIO QBOX", "Patrimonio": "004691", "NS": "514927", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "129", "Equipamento": "BATERIA CAMERA  2  NP F  550", "Patrimonio": "004692", "NS": "BT6900", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "134", "Equipamento": "(TEMPEST) BATERIA CLEAR COM TEMPEST  2400", "Patrimonio": "004693", "NS": "7136440", "Grupo": "INATIVO", "Cliente": "", "Observacoes": ""},
   {"id_item": "211", "Equipamento": "(TEMPEST) BELTPACK CLEAR COM TEMPEST  2400", "Patrimonio": "004696", "NS": "1005054", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "BY NA SALA DE EQUIPAMENTO, DEIXADO PELO RODRIGO EM 12/08------------------------\r\nESCRITO EM: 13/08/2026 09:22"},
@@ -7500,5 +7500,6 @@
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012486", "NS": "15367351", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012487", "NS": "15367407", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012488", "NS": "15367384", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "115", "Equipamento": "BASTIDOR COBALT HPF  9500", "Patrimonio": "012489", "NS": "196026R", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""}
+  {"id_item": "115", "Equipamento": "BASTIDOR COBALT HPF  9500", "Patrimonio": "012489", "NS": "196026R", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
+  {"id_item": "1849", "Equipamento": "TESTADOR DE CABO DE AUDIO QBOX", "Patrimonio": "012490", "NS": "604473", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
