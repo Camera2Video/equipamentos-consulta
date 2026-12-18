@@ -7494,5 +7494,6 @@
   {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012480", "NS": "F09FC2644838", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012481", "NS": "F09FC26445F5", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012482", "NS": "F09FC264460", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012483", "NS": "F09FC2644832", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012483", "NS": "F09FC2644832", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012848", "NS": "15367349", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
