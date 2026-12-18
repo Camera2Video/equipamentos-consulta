@@ -7478,5 +7478,6 @@
   {"id_item": "1706", "Equipamento": "SUNGUN AMARAN ACE P 60  X", "Patrimonio": "012467", "NS": "6HL04J91096", "Grupo": "ENG VERDE ESPN RIO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2173", "Equipamento": "EVS XT 3 6U - (PROPRIEDADE DA EVS)", "Patrimonio": "999997", "NS": "014510", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "2169", "Equipamento": "FILTRO TIFFEN POLARIZADOR 95mm", "Patrimonio": "999998", "NS": "8999999", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "1456", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM V  12  LD", "Patrimonio": "999999", "NS": "100036-951", "Grupo": "FORD", "Cliente": "", "Observacoes": "EQUIPAMENTO DA SAVANA\r\nPATRIMÔNIOS SAVANA: 001477 E 001167"}
+  {"id_item": "1456", "Equipamento": "PAINEL DE COMUNICACAO CLEAR COM V  12  LD", "Patrimonio": "999999", "NS": "100036-951", "Grupo": "FORD", "Cliente": "", "Observacoes": "EQUIPAMENTO DA SAVANA\r\nPATRIMÔNIOS SAVANA: 001477 E 001167"},
+  {"id_item": "1071", "Equipamento": "LENTE SONY FE  16   35  MM SEL  1635  GM  2", "Patrimonio": "012468", "NS": "1906313", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
