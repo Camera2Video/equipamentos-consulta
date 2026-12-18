@@ -7483,5 +7483,6 @@
   {"id_item": "1071", "Equipamento": "LENTE SONY FE  16   35  MM SEL  1635  GM  2", "Patrimonio": "012469", "NS": "1905472", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1207", "Equipamento": "MINI PC LENOVO THINKCENTRE M  920  Q", "Patrimonio": "012470", "NS": "MZ020CJW", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "UPC: 198153571543\r\nWLAN MAC: D4AB61A6BE09\r\nMAC1: C853094B056E"},
   {"id_item": "2177", "Equipamento": "MOUSE BASIC OPTICAL LENOVO", "Patrimonio": "012471", "NS": "174210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2178", "Equipamento": "TECLADO LENOVO PRETO", "Patrimonio": "012472", "NS": "274210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2178", "Equipamento": "TECLADO LENOVO PRETO", "Patrimonio": "012472", "NS": "274210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2177", "Equipamento": "MOUSE BASIC OPTICAL LENOVO", "Patrimonio": "012473", "NS": "374210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
