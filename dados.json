@@ -7495,7 +7495,7 @@
   {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012481", "NS": "F09FC26445F5", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012482", "NS": "F09FC264460", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2143", "Equipamento": "SWITCH UBIQUITI EDGE CORE 16 XG", "Patrimonio": "012483", "NS": "F09FC2644832", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012848", "NS": "15367349", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012484", "NS": "15367349", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012485", "NS": "15367350", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012486", "NS": "15367351", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012487", "NS": "15367407", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
@@ -7505,5 +7505,5 @@
   {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012491", "NS": "01007FG0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012492", "NS": "01007FN0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012493", "NS": "01007BU0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
-  {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012494", "NS": "", "Grupo": "", "Cliente": "", "Observacoes": ""}
+  {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012494", "NS": "P3N269E2N667YW", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
