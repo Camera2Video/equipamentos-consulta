@@ -7502,5 +7502,6 @@
   {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "012488", "NS": "15367384", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "115", "Equipamento": "BASTIDOR COBALT HPF  9500", "Patrimonio": "012489", "NS": "196026R", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
   {"id_item": "1849", "Equipamento": "TESTADOR DE CABO DE AUDIO QBOX", "Patrimonio": "012490", "NS": "604473", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012491", "NS": "01007FG0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012491", "NS": "01007FG0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2182", "Equipamento": "AMPLIFICADOR DE HEADPHONE BEHRINGER POWERPLAY P1", "Patrimonio": "012492", "NS": "01007FN0609AAE", "Grupo": "APOIO FORD", "Cliente": "", "Observacoes": ""}
 ]
