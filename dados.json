@@ -7487,5 +7487,6 @@
   {"id_item": "2177", "Equipamento": "MOUSE BASIC OPTICAL LENOVO", "Patrimonio": "012473", "NS": "374210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2178", "Equipamento": "TECLADO LENOVO PRETO", "Patrimonio": "012474", "NS": "474210", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1207", "Equipamento": "MINI PC LENOVO THINKCENTRE M  920  Q", "Patrimonio": "012475", "NS": "MZ020CJK", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "UPC: 198153571543\r\nWLAN MAC: D4AB1A6BFA3\r\nMAC: C85309524E8F"},
-  {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012476", "NS": "SA00Q0GG", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012476", "NS": "SA00Q0GG", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2179", "Equipamento": "LAPTOP LENOVO THINKBOOK 16", "Patrimonio": "012477", "NS": "SA00Q0JE", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
 ]
