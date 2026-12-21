@@ -52,7 +52,7 @@
   {"id_item": "109", "Equipamento": "BASTIDOR  6800  PLUS HARRIS", "Patrimonio": "000058", "NS": "LHTI0470376012", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "109", "Equipamento": "BASTIDOR  6800  PLUS HARRIS", "Patrimonio": "000059", "NS": "LHTI0525097081", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2144", "Equipamento": "NOBREAK VERTIV 10 KVA KMVRT  6  UXLN", "Patrimonio": "000060", "NS": "2200601847BWFL6", "Grupo": "SNG3", "Cliente": "MANUTENCAO EXTERNA", "Observacoes": ""},
-  {"id_item": "109", "Equipamento": "BASTIDOR  6800  PLUS HARRIS", "Patrimonio": "000061", "NS": "BASTIDOR  6800  PLUS HARRIS", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": "RACK"},
+  {"id_item": "109", "Equipamento": "BASTIDOR  6800  PLUS HARRIS", "Patrimonio": "000061", "NS": "BASTIDOR  6800  PLUS HARRIS", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": "RACK"},
   {"id_item": "2149", "Equipamento": "CARREGADOR DE BATERIA SONY AC V700", "Patrimonio": "000062", "NS": "11438559", "Grupo": "ANGRA DOS REIS", "Cliente": "", "Observacoes": ""},
   {"id_item": "1506", "Equipamento": "PATCHBAY DE VIDEO CANARE  1  2000", "Patrimonio": "000063", "NS": "260000", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1506", "Equipamento": "PATCHBAY DE VIDEO CANARE  1  2000", "Patrimonio": "000064", "NS": "460000", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
