@@ -6602,7 +6602,7 @@
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "011548", "NS": "K0763585", "Grupo": "5992", "Cliente": "", "Observacoes": "SALA DO JORGINHO"},
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "011549", "NS": "K0763596", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": "SALA DO JORGINHO"},
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "011550", "NS": "K0763605", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": "SALA DO JORGINHO"},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "011551", "NS": "K0763593", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": "SALA DO JORGINHO"},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "011551", "NS": "K0763593", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": "SALA DO JORGINHO"},
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "011552", "NS": "K0763571", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "SNG3", "Observacoes": "SALA DO JORGINHO"},
   {"id_item": "568", "Equipamento": "CONVERSOR BLACKMAGIC BI DIRECIONAL SDI TO HDMI  12  G", "Patrimonio": "011553", "NS": "13438518", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "568", "Equipamento": "CONVERSOR BLACKMAGIC BI DIRECIONAL SDI TO HDMI  12  G", "Patrimonio": "011554", "NS": "13438546", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
@@ -7517,9 +7517,9 @@
   {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012503", "NS": "V4T289H2PB8HKS", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012504", "NS": "UXK2S942LXXTMX", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "175", "Equipamento": "BATERIA SONY NP FZ  100", "Patrimonio": "012505", "NS": "LNL28952PAYS9Z", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012506", "NS": "K0820861", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012507", "NS": "K0820850", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012508", "NS": "K0828847", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012509", "NS": "K0820849", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012510", "NS": "K0820858", "Grupo": "SALA JORGINHO / MENINAS", "Cliente": "", "Observacoes": ""}
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012506", "NS": "K0820861", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012507", "NS": "K0820850", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012508", "NS": "K0828847", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012509", "NS": "K0820849", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012510", "NS": "K0820858", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""}
 ]
