@@ -3837,7 +3837,7 @@
   {"id_item": "1939", "Equipamento": "TRIPE SACHTLER VIDEO  25", "Patrimonio": "007545", "NS": "25P02477", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1818", "Equipamento": "TECLADO MICROSOFT WIRED 600 DESKTOP V  2  .  0", "Patrimonio": "007546", "NS": "0065815680478", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "976", "Equipamento": "LEITOR DE CARTOES MULTI FUNCAO", "Patrimonio": "007547", "NS": "WLX-89U3D", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
-  {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "007548", "NS": "9077427", "Grupo": "LOCAÇÃO", "Cliente": "BAND", "Observacoes": "ENTREGUE------------------------\r\nESCRITO EM: 17/02/2026 17:16\r\nESTÁ COM A RECORD, EMPRESTADO - ESCRITO EM 05/01/26"},
+  {"id_item": "882", "Equipamento": "HYPERDECK BLACKMAGIC STUDIO  4  K PRO", "Patrimonio": "007548", "NS": "9077427", "Grupo": "FORD", "Cliente": "", "Observacoes": "ENTREGUE------------------------\r\nESCRITO EM: 17/02/2026 17:16\r\nESTÁ COM A RECORD, EMPRESTADO - ESCRITO EM 05/01/26"},
   {"id_item": "1818", "Equipamento": "TECLADO MICROSOFT WIRED 600 DESKTOP V  2  .  0", "Patrimonio": "007549", "NS": "0065815677118", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "624", "Equipamento": "DANTENAS IO DLINE", "Patrimonio": "007550", "NS": "819209", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "258", "Equipamento": "CAIXA DE SOM GENELEC  8020  A", "Patrimonio": "007552", "NS": "PM2047794", "Grupo": "SNG3", "Cliente": "", "Observacoes": ""},
@@ -5659,7 +5659,7 @@
   {"id_item": "284", "Equipamento": "CAMERA PTZ PANASONIC  4  K AW UE  50  SKPJ", "Patrimonio": "010517", "NS": "F3TRA0012", "Grupo": "ALERJ", "Cliente": "", "Observacoes": ""},
   {"id_item": "1987", "Equipamento": "V MIX PADRAO TORRE GIGABYTE Z  590  CORE I  9  RTX  3060", "Patrimonio": "010518", "NS": "018622188505", "Grupo": "5992", "Cliente": "", "Observacoes": ""},
   {"id_item": "1780", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  24   250  W", "Patrimonio": "010519", "NS": "D8B3706CD491", "Grupo": "SNG2", "Cliente": "", "Observacoes": "SISTEMA DANTE / vMIX - YUAN ------------------------\r\nESCRITO EM: 26/10/2026 10:25"},
-  {"id_item": "1780", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  24   250  W", "Patrimonio": "010520", "NS": "D8B3706CD3D1", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "1780", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  24   250  W", "Patrimonio": "010520", "NS": "D8B3706CD3D1", "Grupo": "SNG2", "Cliente": "", "Observacoes": "COM O YUAN PARA TESTES------------------------\r\nESCRITO EM: 22/12/2026 16:38"},
   {"id_item": "1780", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  24   250  W", "Patrimonio": "010521", "NS": "D8B370CE979", "Grupo": "5992", "Cliente": "", "Observacoes": ""},
   {"id_item": "1780", "Equipamento": "SWITCH UBIQUITI EDGE SWITCH  24   250  W", "Patrimonio": "010522", "NS": "D8B3706CDDA0", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": "PARTE OPERAÇÃO DE VÍDEO"},
   {"id_item": "418", "Equipamento": "CARTAO DE MEMORIA SANDISK SDXC  128  GB", "Patrimonio": "010523", "NS": "", "Grupo": "PENDENTES SNG4", "Cliente": "", "Observacoes": ""},
@@ -7525,5 +7525,6 @@
   {"id_item": "2183", "Equipamento": "TV LG 43 43NU850BPSA", "Patrimonio": "012511", "NS": "1L902", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2183", "Equipamento": "TV LG 43 43NU850BPSA", "Patrimonio": "012512", "NS": "1L769", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""},
   {"id_item": "2184", "Equipamento": "CONVERSOR DIGITAL AQUARIO DTV 9000", "Patrimonio": "000092", "NS": "15550001079161", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2184", "Equipamento": "CONVERSOR DIGITAL AQUARIO DTV 9000", "Patrimonio": "000098", "NS": "11154356001016853", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "2184", "Equipamento": "CONVERSOR DIGITAL AQUARIO DTV 9000", "Patrimonio": "000098", "NS": "11154356001016853", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2184", "Equipamento": "CONVERSOR DIGITAL AQUARIO DTV 9000", "Patrimonio": "012513", "NS": "15550001043711", "Grupo": "FORD", "Cliente": "", "Observacoes": ""}
 ]
