@@ -7521,5 +7521,6 @@
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012507", "NS": "K0820850", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012508", "NS": "K0828847", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""},
   {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012509", "NS": "K0820849", "Grupo": "FORD", "Cliente": "", "Observacoes": ""},
-  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012510", "NS": "K0820858", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""}
+  {"id_item": "665", "Equipamento": "DISTRIBUIDOR DE VIDEO AJA  12  GDA", "Patrimonio": "012510", "NS": "K0820858", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""},
+  {"id_item": "2183", "Equipamento": "TV LG 43 43NU850BPSA", "Patrimonio": "012511", "NS": "1L902", "Grupo": "BAU BRANCO", "Cliente": "", "Observacoes": ""}
 ]
