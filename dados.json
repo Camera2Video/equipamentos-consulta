@@ -914,7 +914,7 @@
   {"id_item": "1047", "Equipamento": "LENTE FUJINON XS  8  X  4  ASXXBB", "Patrimonio": "003122", "NS": "163001631", "Grupo": "SEM GRUPO", "Cliente": "CAMERA2", "Observacoes": ""},
   {"id_item": "537", "Equipamento": "CONTROLE DE ZOOM FUJINON ERD  10  A D  01", "Patrimonio": "003123", "NS": "M11120", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1577", "Equipamento": "RECEPTOR SHURE UR  5", "Patrimonio": "003124", "NS": "1LL1000831-01", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
-  {"id_item": "863", "Equipamento": "HEADSET SENNHEISER HMD  26", "Patrimonio": "003129", "NS": "00301259", "Grupo": "APOIO SNG2 (VW)", "Cliente": "MANUTENCAO CAMERA2", "Observacoes": ""},
+  {"id_item": "863", "Equipamento": "HEADSET SENNHEISER HMD  26", "Patrimonio": "003129", "NS": "00301259", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "550", "Equipamento": "CONTROLE ZOOM CANON ZSD  300  D", "Patrimonio": "003130", "NS": "093564", "Grupo": "APOIO SNG2 (VW)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1682", "Equipamento": "SONY PDW U  1  C/FONTE CABO DE AC", "Patrimonio": "003132", "NS": "30795", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1394", "Equipamento": "MONITOR SONY PVM  740", "Patrimonio": "003133", "NS": "3001029", "Grupo": "ENG ESPN SP", "Cliente": "", "Observacoes": ""},
