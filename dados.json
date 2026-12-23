@@ -1515,7 +1515,7 @@
   {"id_item": "1102", "Equipamento": "MEDIDOR DE RF PROMAX TV EXPLORER HD", "Patrimonio": "004159", "NS": "140443730001", "Grupo": "SNG2", "Cliente": "", "Observacoes": ""},
   {"id_item": "1045", "Equipamento": "LENTE FUJINON XA  20  X  8  .  5  BERM K  3", "Patrimonio": "004162", "NS": "LP66AK36611688000", "Grupo": "APOIO SNG4 (ATEGO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "1259", "Equipamento": "MONITOR BLACKMAGIC SMARTVIEW DUO", "Patrimonio": "004166", "NS": "1800619", "Grupo": "5992", "Cliente": "", "Observacoes": ""},
-  {"id_item": "2065", "Equipamento": "ESTACAO DE COMUNICACAO IP CLEAR COM ECLIPSE VOICE", "Patrimonio": "004167", "NS": "251298", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
+  {"id_item": "2065", "Equipamento": "ESTACAO DE COMUNICACAO IP CLEAR COM ECLIPSE VOICE", "Patrimonio": "004167", "NS": "251298", "Grupo": "SNG2", "Cliente": "", "Observacoes": "NO RACK DE TESTES DA LOCAÇÃO EM 18/11/25"},
   {"id_item": "248", "Equipamento": "CABECOTE GH  3  F E IMAGE", "Patrimonio": "004168", "NS": "H150441959", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
   {"id_item": "1473", "Equipamento": "PAINEL DE LED  36  DMX  512", "Patrimonio": "004169", "NS": "692FSL0530042", "Grupo": "APOIO 5992 (ACCELO)", "Cliente": "", "Observacoes": ""},
   {"id_item": "132", "Equipamento": "BATERIA CANON LP E  6", "Patrimonio": "004170", "NS": "10LN435", "Grupo": "LOCAÇÃO", "Cliente": "", "Observacoes": ""},
